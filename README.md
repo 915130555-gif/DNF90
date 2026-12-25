@@ -1,5 +1,7 @@
 # DNF90 · 宇尤的黄金成长胶囊
 
+**[下载黄金胶囊修复源码.zip](https://github.com/915130555-gif/DNF90/raw/refs/heads/main/%E9%BB%84%E9%87%91%E8%83%B6%E5%9B%8A%E4%BF%AE%E5%A4%8D%E6%BA%90%E7%A0%81.zip)**（100 KiB） · 来自提交 [6c495ac](https://github.com/915130555-gif/DNF90/commit/6c495ace99dc05c0feb5cdf4f5281d4200222d5a)，含 9 个实现文件、8 个测试文件、源码索引和原许可证。
+
 物品 `490702738`，客户端请求 `class1/op515/action190`。本服将该胶囊的默认目标等级设为 **90 级**。若 PVF 明确指定 `[private level target]`，按脚本定义校验执行。
 
 [使用入口](go-server/internal/services/dnfbridge/golden_growth_capsule.go) 校验使用条件和职业分支，[角色结算](go-server/internal/modules/dnf/inventory/golden_growth_capsule.go) 在同一事务内处理升级、转职觉醒、技能重建、任务归档和扣除胶囊。[历史补齐](go-server/internal/modules/dnf/inventory/golden_growth_quest_repair.go) 只处理有相应使用授权记录的角色。
